@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Website - Single Page with Order Section</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">Coffee</div>
+  <nav>
+    <a href="#" data-section="home" class="nav-link active">Home</a>
+    <a href="#" data-section="about" class="nav-link">About</a>
+    <a href="#" data-section="menu" class="nav-link">Menu</a>
+    <a href="#" data-section="testimonials" class="nav-link">Feedback</a>
+    <a href="#" data-section="gallery" class="nav-link">Gallery</a>
+    <a href="#" data-section="order" class="nav-link">Order</a>
+    <a href="#" data-section="contact" class="nav-link">Contact</a>
+  </nav>
+</header>
+
+ <video autoplay muted loop id="bgVideo">
+  <source src="images/2909914-uhd_3840_2024_24fps.mp4" type="video/mp4">
+</video>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="active" aria-label="Home Section">
+    <div class="home-content">
+      <div class="home-text">
+        <div class="best">Best Coffee</div>
+        <h2>Make your day great with our special coffee!</h2>
+        <p>Welcome to our coffee paradise where every bean tells a story and every cup sparks joy.</p>
+        <div class="btn-group">
+          <button class="btn btn-order" id="orderNowBtn">Order Now</button>
+          <button class="btn btn-contact" id="contactUsBtn">Contact Us</button>
+        </div>
+      </div>
+      <div class="home-img">
+  <video width="400" controls poster="poster-image.jpg"  autoplay muted loop playsinline>
+    <source src="images/2909914-uhd_3840_2024_24fps.mp4" type="video/mp4">
+
+  <!-- Agar video load fail ho jaye -->
+  <img src="images/coffee-hero-section.png" width="400" alt="Video not supported"></video>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-label="About Section">
+    <h1>About Us</h1>
+    <p>We are passionate about bringing you the finest coffee experience. Our beans are sourced ethically and roasted to perfection. Our mission is to make every coffee moment unforgettable.</p>
+    <div id="about-img">
+      <img src="images/about-image.jpg" alt="Coffee Image 1" />
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" aria-label="Menu Section">
+    <h1>Our Menu</h1>
+    <ul>
+      <li>Espresso - Rs:300.00</li>
+      <li>Americano - Rs:350.00</li>
+      <li>Cappuccino - Rs:400.00</li>
+      <li>Latte - Rs:450.00</li>
+      <li>Mocha - Rs:500.00</li>
+      <li>Cold Brew - Rs:400.00</li>
+    </ul>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section id="testimonials" aria-label="Testimonials Section">
+    <h1>Feedback</h1>
+    <blockquote>"The best coffee I've ever had! The aroma and flavor are unbeatable." - Suraj Kumar.</blockquote>
+    <blockquote>"Cozy atmosphere and excellent service. Highly recommend this place." - Jacky Petter.</blockquote>
+    <blockquote>"My daily go-to coffee shop. Always fresh and delicious." - Emily Roy.</blockquote>
+    <blockquote>"The best coffee I've ever had! The aroma and flavor are unbeatable." - Sanjeet Kumar.</blockquote>
+    <blockquote>"Cozy atmosphere and excellent service. Highly recommend this place." - Joy Parker.</blockquote>
+    <blockquote>"My daily go-to coffee shop. Always fresh and delicious." - Tannu Shree.</blockquote>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-label="Gallery Section">
+    <h1>Gallery</h1>
+    <div class="gallery-container">
+      <img src="images/gallery-1.jpg" alt="Coffee Image 1" />
+      <img src="images/gallery-2.jpg" alt="Coffee Beans" />
+      <img src="images/gallery-3.jpg" alt="Coffee Cup"/>
+      <img src="images/gallery-4.jpg" alt="Coffee Image 1" />
+      <img src="images/gallery-5.jpg" alt="Coffee Beans" />
+      <img src="images/gallery-6.jpg" alt="Coffee Cup"/>
+      <img src="images/gallery-1.jpg" alt="Coffee Image 1" />
+      <img src="images/gallery-3.jpg" alt="Coffee Beans" />
+      <img src="images/gallery-5.jpg" alt="Coffee Cup"/>
+      <img src="images/gallery-1.jpg" alt="Coffee Image 1" />
+      <img src="images/gallery-2.jpg" alt="Coffee Beans" />
+      <img src="images/gallery-3.jpg" alt="Coffee Cup"/>
+      <img src="images/gallery-4.jpg" alt="Coffee Image 1" />
+      <img src="images/gallery-5.jpg" alt="Coffee Beans" />
+      <img src="images/gallery-6.jpg" alt="Coffee Cup"/>
+      <img src="images/gallery-1.jpg" alt="Coffee Image 1" />
+      <img src="images/gallery-3.jpg" alt="Coffee Beans" />
+      <img src="images/gallery-5.jpg" alt="Coffee Cup"/>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section id="order" aria-label="Order Section">
+    <h1>Place Your Order</h1>
+    <form id="orderForm">
+      <label for="coffeeType">Coffee Type:</label>
+      <select id="coffeeType" name="coffeeType" required>
+        <option value="" disabled selected>Select your coffee</option>
+        <option value="Espresso">Espresso - Rs:300.00</option>
+        <option value="Americano">Americano - Rs:300.50</option>
+        <option value="Cappuccino">Cappuccino - Rs:400.00</option>
+        <option value="Latte">Latte - Rs:450.00</option>
+        <option value="Mocha">Mocha - Rs:500.00</option>
+        <option value="Cold Brew">Cold Brew - Rs:4.00</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required />
+
+      <label for="instructions">Special Instructions:</label>
+      <textarea id="instructions" name="instructions" rows="4" placeholder="Any special requests?"></textarea>
+
+      <button type="submit" class="submit-btn">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-label="Contact Section">
+    <h1>Contact Us</h1>
+    <p>Feel free to reach out to us through the following means:</p>
+    <p>Email: chinturaj@coffeeparadise.com</p>
+    <p>Phone: +91 7481819464</p>
+    <p>Address: Jagatpura,Coffee Street, Jaipur</p>
+
+    <h2 style="margin-top: 30px; color: #d67e26; font-family: 'Pacifico', cursive;">Send us a message</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input id="name" name="name" type="text" required />
+
+      <label for="email">Email:</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </section>
+
+</main>
+<footer>
+  <div class="footer-container">
+
+    <!-- Left Content -->
+    <div class="footer-left">
+      <h2 class="footer-logo">Coffee</h2>
+      <p>Enjoy the best coffee every day. Freshly brewed with love!</p>
+
+      <h3 class="footer-heading">Opening Hours</h3>
+      <p>Mon - Fri: 8:00 AM - 10:00 PM</p>
+      <p>Sat - Sun: 9:00 AM - 11:00 PM</p>
+
+      <h3 class="footer-heading">Contact</h3>
+      <p><i class="fa-solid fa-envelope"></i> chinturaj@coffee.com</p>
+      <p><i class="fa-solid fa-phone"></i> +91 7481819464</p>
+    </div>
+
+
+    <!-- Middle Content (Links + Newsletter) -->
+    <div class="footer-middle">
+
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#" data-section="home"><p id="qlHome">Home</p></a></li>
+        <li><a href="#" data-section="about"><p id="qlAbout">About</p></a></li>
+        <li><a href="#" data-section="menu"><p id="qlMenu">Menu</p></a></li>
+        <li><a href="#" data-section="order"><p id="qlOrder">Order</p></a></li>
+        <li><a href="#" data-section="contact"><p id="qlContact">Contact</p></a></li>
+      </ul>
+
+      <h3 class="footer-heading">Subscribe to Newsletter</h3>
+      <div class="newsletter">
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+      </div>
+
+    </div>
+
+
+    <!-- Right Content (Map + Social Icons) -->
+    <div class="footer-right">
+
+      <h3>Find Us</h3>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241314.16789167625!2d72.74109905659082!3d19.082197839852914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63d71b1e55b%3A0xf4d0a69c75568128!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1701234567890"
+        width="100%" height="160" style="border:0; border-radius:10px;" allowfullscreen="">
+      </iframe>
+
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><i id="fbIcon" class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i id="instaIcon" class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i id="linkedinIcon" class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i id="githubIcon" class="fa-brands fa-github"></i></a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2025 Coffee Paradise | All Rights Reserved</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
